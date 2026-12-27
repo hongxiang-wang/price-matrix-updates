@@ -1,9 +1,9 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.6",
-  "file": "CompanyInternal-1.0.6.exe",
-  "size": 23925118,
-  "sha256": "3cf531e8869a67f54abb0588edfa76aa83d4c06d83dc54a16d9220a9c5d45de9",
+  "version": "1.0.7",
+  "file": "CompanyInternal-1.0.7.exe",
+  "size": 23933458,
+  "sha256": "65c7b5f368c05c234bedb1b92549d1570f1575141262d1973bfc4f3c1b78ab1d",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "店铺管理可按店铺选择在本机加密记住账号和密码。一键重新登录优先复用工作台，需要验证时请本人完成。"
+  "notes": "本次仍需完整安装。升级后将后台下载后续更新，优先使用匹配的增量包，支持断点续传、自动切换 GitHub 线路，可在系统设置查看下载速度和剩余时间。确认后再重启安装。"
 }
