@@ -1,9 +1,9 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.5",
-  "file": "CompanyInternal-1.0.5.exe",
-  "size": 23919117,
-  "sha256": "96515ca0201a443fa0d714e8aca0d2aecf7e8d76ddcf4c95f24f73727eb22ce6",
+  "version": "1.0.6",
+  "file": "CompanyInternal-1.0.6.exe",
+  "size": 23925118,
+  "sha256": "3cf531e8869a67f54abb0588edfa76aa83d4c06d83dc54a16d9220a9c5d45de9",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "店铺核对支持名称末尾的旗舰店、旗舰及子账号差异。改进已保存账号的登录流程。商品管理与极速改价搜索时先清除上次的标题、商品 ID 和商家编码。"
+  "notes": "店铺管理可按店铺选择在本机加密记住账号和密码。一键重新登录优先复用工作台，需要验证时请本人完成。"
 }
