@@ -1,9 +1,9 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.3",
-  "file": "CompanyInternal-1.0.3.exe",
-  "size": 23903659,
-  "sha256": "e73e6f3d2c6ff569d95a3a8708e7e791797ee9ba0bc03e564d03b360710c7e7d",
+  "version": "1.0.5",
+  "file": "CompanyInternal-1.0.5.exe",
+  "size": 23919117,
+  "sha256": "96515ca0201a443fa0d714e8aca0d2aecf7e8d76ddcf4c95f24f73727eb22ce6",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "修复新建安装目录时误报路径过长的问题。现在可直接输入多层中文路径，安装时自动创建。在线更新沿用当前目录，如需换盘，请退出托盘程序后运行 1.0.3 完整安装包。"
+  "notes": "店铺核对支持名称末尾的旗舰店、旗舰及子账号差异。改进已保存账号的登录流程。商品管理与极速改价搜索时先清除上次的标题、商品 ID 和商家编码。"
 }
