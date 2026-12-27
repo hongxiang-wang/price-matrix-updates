@@ -1,0 +1,9 @@
+{
+  "product": "company-v1-win-x64",
+  "version": "1.0.1",
+  "file": "CompanyInternal-1.0.1.exe",
+  "size": 23883227,
+  "sha256": "2e4063c4342b33e8f755cc0338be3df89bdac6b712990512a888e6234bdc55ec",
+  "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
+  "notes": "新增在线更新。启动时在后台检查新版本，也可在系统设置中手动检查。确认后下载并校验安装包，更新前自动备份本地业务库。"
+}
