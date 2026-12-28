@@ -1,18 +1,18 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.12",
-  "file": "CompanyInternal-1.0.12.exe",
-  "size": 23976833,
-  "sha256": "5002d75b23d56c9b009c9376b50b9ae4d44d017c67f77cce47c633d24500b1e3",
+  "version": "1.0.17",
+  "file": "CompanyInternal-1.0.17.exe",
+  "size": 23984767,
+  "sha256": "edcf69e1053bd3c5afb0f42470c6d30a3f4ff33e50a47b03c49eca9ea6f921b8",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "物流预警优化包裹搜索和复查。支持从订单联系买家并按店记住千牛账号。侧栏红点仅统计不足一小时或已超时的待处理预警。",
+  "notes": "物流预警按店长期记住旺旺，切店和重启不再重复选，支持取消本店默认。启动时减少重复登录请求。",
   "delta": {
     "format": 1,
-    "from": "1.0.7",
-    "baseSize": 23933458,
-    "baseSha256": "65c7b5f368c05c234bedb1b92549d1570f1575141262d1973bfc4f3c1b78ab1d",
-    "file": "CompanyInternal-1.0.7-to-1.0.12.delta",
-    "size": 321559,
-    "sha256": "c85bd01f2a4481b142888e8a1fbedd3f1f3463b39bcd1054de0eda7b81e25c32"
+    "from": "1.0.12",
+    "baseSize": 23976833,
+    "baseSha256": "5002d75b23d56c9b009c9376b50b9ae4d44d017c67f77cce47c633d24500b1e3",
+    "file": "CompanyInternal-1.0.12-to-1.0.17.delta",
+    "size": 235038,
+    "sha256": "0ede53e9c80f19faa43a50d328b6371db5da7432bd32396f0899fefae709d8bc"
   }
 }
