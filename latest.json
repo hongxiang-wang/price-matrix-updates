@@ -1,18 +1,18 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.31",
-  "file": "CompanyInternal-1.0.31.exe",
-  "size": 24051248,
-  "sha256": "06a8dd377208ffed65e9453b313507451c3d344344ca0a1b9b5189a4cf9f28f3",
+  "version": "1.0.32",
+  "file": "CompanyInternal-1.0.32.exe",
+  "size": 24056679,
+  "sha256": "67c0e8527a9cdf6ba51398da84fdb3cce6637a3adf6448235bc25a4f90190dee",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "商品同步 R14 单图验证版。使用店铺独立图片空间，校验图片链接后尝试在商品编辑页试填。批量图片处理关闭，单图验证不自动提交商品。请先在非在售测试商品上验证。更新前请保存工作并结束千牛操作。",
+  "notes": "库存管理 1.0.32。单件商品一键填充整组 SKU，按编号核对千牛的改后可售库存，显示核对数量和耗时。支持普通五列表和七列表中的单批次现货。切换商品时保留未提交的草稿。填充后需另点「提交修改」才会提交。请先保存工作，再重启更新。",
   "delta": {
     "format": 1,
-    "from": "1.0.17",
-    "baseSize": 23984767,
-    "baseSha256": "edcf69e1053bd3c5afb0f42470c6d30a3f4ff33e50a47b03c49eca9ea6f921b8",
-    "file": "CompanyInternal-1.0.17-to-1.0.31.delta",
-    "size": 693964,
-    "sha256": "1c4e32e7786597a5f2104213c097f4e1bd8e6c71a23128da6c94e696ff881b29"
+    "from": "1.0.31",
+    "baseSize": 24051248,
+    "baseSha256": "06a8dd377208ffed65e9453b313507451c3d344344ca0a1b9b5189a4cf9f28f3",
+    "file": "CompanyInternal-1.0.31-to-1.0.32.delta",
+    "size": 270222,
+    "sha256": "9bcbcd7d034ebc3c14c7463f407df2f4a7802ff70e86cddcfd9a021719e02327"
   }
 }
