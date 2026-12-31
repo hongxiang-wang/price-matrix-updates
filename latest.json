@@ -1,18 +1,18 @@
 {
   "product": "company-v1-win-x64",
-  "version": "1.0.17",
-  "file": "CompanyInternal-1.0.17.exe",
-  "size": 23984767,
-  "sha256": "edcf69e1053bd3c5afb0f42470c6d30a3f4ff33e50a47b03c49eca9ea6f921b8",
+  "version": "1.0.31",
+  "file": "CompanyInternal-1.0.31.exe",
+  "size": 24051248,
+  "sha256": "06a8dd377208ffed65e9453b313507451c3d344344ca0a1b9b5189a4cf9f28f3",
   "issuerSha256": "0002b45e129be6e71f9514f7887fc89c6eb9f7f256919ded4e68740e40f0dc9a",
-  "notes": "物流预警按店长期记住旺旺，切店和重启不再重复选，支持取消本店默认。启动时减少重复登录请求。",
+  "notes": "商品同步 R14 单图验证版。使用店铺独立图片空间，校验图片链接后尝试在商品编辑页试填。批量图片处理关闭，单图验证不自动提交商品。请先在非在售测试商品上验证。更新前请保存工作并结束千牛操作。",
   "delta": {
     "format": 1,
-    "from": "1.0.12",
-    "baseSize": 23976833,
-    "baseSha256": "5002d75b23d56c9b009c9376b50b9ae4d44d017c67f77cce47c633d24500b1e3",
-    "file": "CompanyInternal-1.0.12-to-1.0.17.delta",
-    "size": 235038,
-    "sha256": "0ede53e9c80f19faa43a50d328b6371db5da7432bd32396f0899fefae709d8bc"
+    "from": "1.0.17",
+    "baseSize": 23984767,
+    "baseSha256": "edcf69e1053bd3c5afb0f42470c6d30a3f4ff33e50a47b03c49eca9ea6f921b8",
+    "file": "CompanyInternal-1.0.17-to-1.0.31.delta",
+    "size": 693964,
+    "sha256": "1c4e32e7786597a5f2104213c097f4e1bd8e6c71a23128da6c94e696ff881b29"
   }
 }
